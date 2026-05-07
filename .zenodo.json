@@ -1,0 +1,38 @@
+{
+  "title": "Income and price elasticities of food items across the globe: replication archive",
+  "description": "Replication archive for Nugroho, Mariano, Verikios, and Clements (2026), Nature Food. Includes the EViews program estimating a differential Rotterdam demand system on pooled 2017 and 2021 International Comparison Program (ICP) data across 173 economies and 11 food categories, the EViews workfile containing the cleaned country-year panel, and the Python/Streamlit application for country-specific elasticity calculations, Staple Vulnerability Index construction, and figure generation. Note: running the estimation step (rotterdam_pooled_icp.prg) requires a commercial EViews 12 license (https://www.eviews.com); the post-processing step runs on open-source Python.",
+  "creators": [
+    {
+      "name": "Nugroho, Anda",
+      "affiliation": "Commonwealth Scientific and Industrial Research Organisation, Australia"
+    },
+    {
+      "name": "Mariano, Marc Jim M.",
+      "affiliation": "Commonwealth Scientific and Industrial Research Organisation, Australia"
+    },
+    {
+      "name": "Verikios, George",
+      "affiliation": "Commonwealth Scientific and Industrial Research Organisation, Australia; Department of Accounting, Finance and Economics, Griffith University, Australia"
+    },
+    {
+      "name": "Clements, Kenneth W.",
+      "affiliation": "Economics Department, Business School, the University of Western Australia, Australia"
+    }
+  ],
+  "keywords": [
+    "food demand",
+    "Rotterdam demand system",
+    "income elasticity",
+    "price elasticity",
+    "International Comparison Program",
+    "ICP",
+    "Staple Vulnerability Index",
+    "food security",
+    "consumer demand",
+    "cross-country analysis"
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "language": "eng"
+}
